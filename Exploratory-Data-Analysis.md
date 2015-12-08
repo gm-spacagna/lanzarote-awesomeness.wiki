@@ -7,7 +7,9 @@ Insights from Exploratory Data Analysis:
 * Number of Transactions per Customer
 * Percentiles for (Gender, Sex)
 * Percentiles (Ocupational ID, Marital Status)
+
 ----NEW----
+
 * Sum Transaction Value per Day Of Week
 * Sum Transaction Value per Customer
 * Count Customers Pers Transaction Value
