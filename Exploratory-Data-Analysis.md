@@ -1,5 +1,8 @@
 Insights from Exploratory Data Analysis:
-# GENERAL STATISTICS for Curious and Dirty Minds
+# GENERAL STATS for Dirty and Curious Minds
+
+--batch 1
+
 * Number of Businesses
 * Number of Customers
 * Number of Transactions
@@ -8,11 +11,11 @@ Insights from Exploratory Data Analysis:
 * Percentiles for (Gender, Sex)
 * Percentiles (Ocupational ID, Marital Status)
 
-----NEW----
+--batch 2
 
 * Sum Transaction Value per Day Of Week
 * Sum Transaction Value per Customer
-* Count Customers Pers Transaction Value
+* Count Customers Per Transaction Value
 * Average Transaction Value Per Business
 * Average Transaction Value Per Customer
 * Count Transactions Per District
