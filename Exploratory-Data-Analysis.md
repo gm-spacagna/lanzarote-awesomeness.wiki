@@ -8,3 +8,6 @@ Insights from Exploratory Data Analysis:
 * Percentiles for (Gender, Sex)
 * Percentiles (Ocupational ID, Marital Status)
 * Percentile Sum Per Day Of Week
+* Percentiles Amount spend per customer
+* Percentiles Amount spend per business
+* Distribution of merchant codes
