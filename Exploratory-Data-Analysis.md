@@ -6,6 +6,5 @@ Insights from Exploratory Data Analysis:
 * Number of Transactions per Business
 * Number of Transactions per Customer
 * Percentiles for (Gender, Sex)
-* Percentiles for Customer Acorn ID
-* Percentiles (OcupationalID, Marital Status)
+* Percentiles (Ocupational ID, Marital Status)
 * Percentile Sum Per Day Of Week
