@@ -10,4 +10,9 @@ Insights from Exploratory Data Analysis:
 * Percentile Sum Per Day Of Week
 * Percentiles Amount spend per customer
 * Percentiles Amount spend per business
-* Distribution of merchant codes
+* Distribution of merchant codes per transactions (sums)
+* Gender merchant code
+* Number of Businesses per district
+* Number of transactions per district
+* Transaction value per district
+* Merchant codes per district
