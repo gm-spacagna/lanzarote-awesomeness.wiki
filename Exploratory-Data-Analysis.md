@@ -7,13 +7,15 @@ Insights from Exploratory Data Analysis:
 * Number of Transactions per Customer
 * Percentiles for (Gender, Sex)
 * Percentiles (Ocupational ID, Marital Status)
-
-* Percentile Sum Per Day Of Week
-* Percentiles Amount spend per customer
-* Percentiles Amount spend per business
-* Distribution of merchant codes per transactions (sums)
-* Gender merchant code
-* Number of Businesses per district
-* Number of transactions per district
-* Transaction value per district
-* Merchant codes per district
+==
+* Sum Transaction Value per Day Of Week
+* Sum Transaction Value per Customer
+* Count Customers Pers Transaction Value
+* Average Transaction Value Per Business
+* Average Transaction Value Per Customer
+* Count Transactions Per District
+* Sum Transaction Value Per District
+* Average Transaction Value per District
+* Unique Merchant Codes Per District
+* Average Transaction Value Per Merchant Code
+* Average Transaction Value Per Gender x Merchant Code
